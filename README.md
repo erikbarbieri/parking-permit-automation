@@ -7,11 +7,11 @@
 **A Python automation project that filled out a visitor-parking website, generated a parking permit, and sent proof of the permit to Discord.** It also supported optional automatic renewal, so I wouldn't have to keep repeating the same process manually.
 
 > [!IMPORTANT]
-> **Project status: archived! - no longer functional as written.** This project was built for the old RPM2Park visitor-parking website back when I lived in Dallas in 2024. The website's URL and workflow have since changed, so the original automation no longer works. I've moved away and don't plan to update it. The code and screenshots are preserved here to demonstrate what I built! :)
+> **Project status: archived! - no longer functional as written.** This project was built for the old RPM2Park visitor-parking website back when I lived in Dallas in 2024, and I used it continually for about a year! The website's URL and workflow have since changed, so the original automation no longer works. I've also moved away from Dallas and don't plan to update it because I no longer have a use for it. The code and screenshots are preserved here to demonstrate what I built!! :)
 
 ## Why I built it
 
-I was inspired by a **$200 tow fee** after a three-hour gap between my free visitor parking permits. So the obvious next step was to build this tool to automate the permit-registration process, keep a screenshot of the result, and schedule my next permit when the current one expired!! STOP TOWING ME!! >:(
+I was inspired by a **$200 tow fee** after a *three-hour gap* between my free visitor parking permits where I was towed. So the obvious next step was to build this tool to automate the permit-registration process, keep a screenshot of the result, and schedule my next permit when the current one expired!!
 
 ## How it worked
 
@@ -19,7 +19,7 @@ I was inspired by a **$200 tow fee** after a three-hour gap between my free visi
 2. **Fill out the vehicle and confirmation forms.** The script entered the license plate, vehicle make, model, and color; advanced through the authorization page; re-entered the plate for verification; checked the confirmation box; and submitted the form.
 3. **Capture the completed permit.** Once the confirmation page loaded, it read the expiration date, waited for the QR code, and captured a full-page screenshot.
 4. **Send the permit to Discord (optional).** A Discord bot uploaded the screenshot to a configured channel.
-5. **Schedule renewal (optional).** The program could also create a Windows Task Scheduler task to run itself again **at the permit's expiration time**, since you weren't allowed to renew your permit until it expired which is why I originally got towed >:(
+5. **Schedule renewal (optional).** The program could also create a Windows Task Scheduler task to run itself again **at the permit's expiration time**, *since you weren't allowed to renew your permit until it expired which is why I originally got towed </3*
 
 The optional features and vehicle/property details were controlled through `config.yaml` rather than hard-coded into the Python script!! Because configs are very nice :3
 
