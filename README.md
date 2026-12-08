@@ -2,7 +2,7 @@
 
 ![Animated walkthrough of the original parking-permit website, generated permit, and Discord delivery](assets/parking-permit-demo.gif)
 
-# Parking Permit Generator
+# Parking Permit Automation Tool
 
 **A Python automation project that filled out a visitor-parking website, generated a parking permit, and sent proof of the permit to Discord.** It also supported optional automatic renewal, so I wouldn't have to keep repeating the same process manually.
 
